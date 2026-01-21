@@ -1,0 +1,76 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Backend", "Backend", "{1BC8FA69-1F71-4FE0-9AD3-4B1FE1B613C5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Frontend", "Frontend", "{36019982-81BD-4A40-8D58-6244C43FF6E5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{B3D95A22-5409-46CB-A2D2-D59E383ED3B0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{8312D886-A3FE-4531-A2B6-AEAED3AD92CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.API", "src\Backend\PapperCutCalculator.API\PaperCutCalculator.API.csproj", "{D95221C7-E10A-4F40-82F3-74D761E2C522}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Domain", "src\Backend\PapperCutCalculator.Domain\PaperCutCalculator.Domain.csproj", "{5CD36404-3532-4B99-B015-7F81D86B95F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Infrastructure", "src\Backend\PapperCutCalculator.Infrastructure\PaperCutCalculator.Infrastructure.csproj", "{5E707308-2D2E-4F2E-89E1-639CF1FD7964}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Application", "src\Backend\PapperCutCalculator.Application\PaperCutCalculator.Application.csproj", "{E4AEC3C0-E3A2-43B9-B555-560017E007CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Exceptions", "src\Shared\PapperCutCalculator.Exceptions\PaperCutCalculator.Exceptions.csproj", "{A08342A0-F7E6-4E9D-BBD7-F45CAE6C8B64}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Communication", "src\Shared\PapperCutCalculator.Communication\PaperCutCalculator.Communication.csproj", "{8BD5B6A2-455A-4310-8AD9-1125D5C3D5B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D95221C7-E10A-4F40-82F3-74D761E2C522}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D95221C7-E10A-4F40-82F3-74D761E2C522}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D95221C7-E10A-4F40-82F3-74D761E2C522}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D95221C7-E10A-4F40-82F3-74D761E2C522}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CD36404-3532-4B99-B015-7F81D86B95F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CD36404-3532-4B99-B015-7F81D86B95F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CD36404-3532-4B99-B015-7F81D86B95F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CD36404-3532-4B99-B015-7F81D86B95F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E707308-2D2E-4F2E-89E1-639CF1FD7964}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E707308-2D2E-4F2E-89E1-639CF1FD7964}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E707308-2D2E-4F2E-89E1-639CF1FD7964}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E707308-2D2E-4F2E-89E1-639CF1FD7964}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4AEC3C0-E3A2-43B9-B555-560017E007CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4AEC3C0-E3A2-43B9-B555-560017E007CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4AEC3C0-E3A2-43B9-B555-560017E007CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4AEC3C0-E3A2-43B9-B555-560017E007CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A08342A0-F7E6-4E9D-BBD7-F45CAE6C8B64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A08342A0-F7E6-4E9D-BBD7-F45CAE6C8B64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A08342A0-F7E6-4E9D-BBD7-F45CAE6C8B64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A08342A0-F7E6-4E9D-BBD7-F45CAE6C8B64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BD5B6A2-455A-4310-8AD9-1125D5C3D5B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BD5B6A2-455A-4310-8AD9-1125D5C3D5B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BD5B6A2-455A-4310-8AD9-1125D5C3D5B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BD5B6A2-455A-4310-8AD9-1125D5C3D5B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1BC8FA69-1F71-4FE0-9AD3-4B1FE1B613C5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{36019982-81BD-4A40-8D58-6244C43FF6E5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B3D95A22-5409-46CB-A2D2-D59E383ED3B0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D95221C7-E10A-4F40-82F3-74D761E2C522} = {1BC8FA69-1F71-4FE0-9AD3-4B1FE1B613C5}
+		{5CD36404-3532-4B99-B015-7F81D86B95F1} = {1BC8FA69-1F71-4FE0-9AD3-4B1FE1B613C5}
+		{5E707308-2D2E-4F2E-89E1-639CF1FD7964} = {1BC8FA69-1F71-4FE0-9AD3-4B1FE1B613C5}
+		{E4AEC3C0-E3A2-43B9-B555-560017E007CA} = {1BC8FA69-1F71-4FE0-9AD3-4B1FE1B613C5}
+		{A08342A0-F7E6-4E9D-BBD7-F45CAE6C8B64} = {B3D95A22-5409-46CB-A2D2-D59E383ED3B0}
+		{8BD5B6A2-455A-4310-8AD9-1125D5C3D5B8} = {B3D95A22-5409-46CB-A2D2-D59E383ED3B0}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A485D023-58AB-42FE-8FE6-0EC69BD285F2}
+	EndGlobalSection
+EndGlobal
