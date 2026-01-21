@@ -13,17 +13,17 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{B3D95A
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{8312D886-A3FE-4531-A2B6-AEAED3AD92CA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.API", "src\Backend\PapperCutCalculator.API\PaperCutCalculator.API.csproj", "{D95221C7-E10A-4F40-82F3-74D761E2C522}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.API", "src\Backend\PaperCutCalculator.API\PaperCutCalculator.API.csproj", "{D95221C7-E10A-4F40-82F3-74D761E2C522}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Domain", "src\Backend\PapperCutCalculator.Domain\PaperCutCalculator.Domain.csproj", "{5CD36404-3532-4B99-B015-7F81D86B95F1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Domain", "src\Backend\PaperCutCalculator.Domain\PaperCutCalculator.Domain.csproj", "{5CD36404-3532-4B99-B015-7F81D86B95F1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Infrastructure", "src\Backend\PapperCutCalculator.Infrastructure\PaperCutCalculator.Infrastructure.csproj", "{5E707308-2D2E-4F2E-89E1-639CF1FD7964}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Infrastructure", "src\Backend\PaperCutCalculator.Infrastructure\PaperCutCalculator.Infrastructure.csproj", "{5E707308-2D2E-4F2E-89E1-639CF1FD7964}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Application", "src\Backend\PapperCutCalculator.Application\PaperCutCalculator.Application.csproj", "{E4AEC3C0-E3A2-43B9-B555-560017E007CA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Application", "src\Backend\PaperCutCalculator.Application\PaperCutCalculator.Application.csproj", "{E4AEC3C0-E3A2-43B9-B555-560017E007CA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Exceptions", "src\Shared\PapperCutCalculator.Exceptions\PaperCutCalculator.Exceptions.csproj", "{A08342A0-F7E6-4E9D-BBD7-F45CAE6C8B64}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Exceptions", "src\Shared\PaperCutCalculator.Exceptions\PaperCutCalculator.Exceptions.csproj", "{A08342A0-F7E6-4E9D-BBD7-F45CAE6C8B64}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Communication", "src\Shared\PapperCutCalculator.Communication\PaperCutCalculator.Communication.csproj", "{8BD5B6A2-455A-4310-8AD9-1125D5C3D5B8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaperCutCalculator.Communication", "src\Shared\PaperCutCalculator.Communication\PaperCutCalculator.Communication.csproj", "{8BD5B6A2-455A-4310-8AD9-1125D5C3D5B8}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

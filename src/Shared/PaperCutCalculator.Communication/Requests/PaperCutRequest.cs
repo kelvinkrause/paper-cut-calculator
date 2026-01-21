@@ -1,4 +1,4 @@
-﻿namespace PapperCutCalculator.Communication.Requests
+﻿namespace PaperCutCalculator.Communication.Requests
 {
     public class PaperCutRequest
     {

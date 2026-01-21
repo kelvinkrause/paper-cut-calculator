@@ -1,5 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using PapperCutCalculator.Communication.Requests;
+using PaperCutCalculator.Communication.Requests;
 using PapperCutCalculator.Communication.Responses;
 
 namespace PaperCutCalculator.API.Controller

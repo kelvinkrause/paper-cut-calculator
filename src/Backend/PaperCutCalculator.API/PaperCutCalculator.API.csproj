@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Shared\PapperCutCalculator.Communication\PaperCutCalculator.Communication.csproj" />
+    <ProjectReference Include="..\..\Shared\PaperCutCalculator.Communication\PaperCutCalculator.Communication.csproj" />
   </ItemGroup>
 
 </Project>
