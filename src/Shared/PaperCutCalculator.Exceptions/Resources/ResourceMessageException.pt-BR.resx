@@ -156,4 +156,7 @@
   <data name="PAPERCUT_SMALL_WIDTH_LTE_LARGE_WIDTH" xml:space="preserve">
     <value>A largura da folha menor deve ser inferior ou igual ao comprimento da folha maior.</value>
   </data>
+  <data name="UNKNOW_ERROR" xml:space="preserve">
+    <value>Erro desconhecido.</value>
+  </data>
 </root>

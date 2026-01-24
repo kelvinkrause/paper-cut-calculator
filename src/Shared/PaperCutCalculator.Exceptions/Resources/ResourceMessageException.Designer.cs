@@ -176,5 +176,14 @@ namespace PaperCutCalculator.Exceptions.Resources {
                 return ResourceManager.GetString("PAPERCUT_SMALL_WIDTH_LTE_LARGE_WIDTH", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Unknown error..
+        /// </summary>
+        public static string UNKNOW_ERROR {
+            get {
+                return ResourceManager.GetString("UNKNOW_ERROR", resourceCulture);
+            }
+        }
     }
 }

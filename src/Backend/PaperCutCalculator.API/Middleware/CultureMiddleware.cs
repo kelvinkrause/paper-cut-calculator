@@ -10,7 +10,7 @@ namespace PaperCutCalculator.API.Middleware
             _next = next;
         }
 
-        public void Invoke(HttpContext context)
+        public async Task InvokeAsync(HttpContext context)
         {
             var supportedLanguages = CultureInfo.GetCultures(CultureTypes.AllCultures);
 
@@ -27,7 +27,7 @@ namespace PaperCutCalculator.API.Middleware
             CultureInfo.CurrentCulture = culture;
             CultureInfo.CurrentUICulture = culture;
 
-            _next(context);
+            await _next(context);
         }
     }
 }

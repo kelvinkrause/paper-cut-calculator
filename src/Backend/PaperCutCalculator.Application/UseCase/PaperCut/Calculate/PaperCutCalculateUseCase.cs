@@ -1,5 +1,6 @@
 ﻿using PaperCutCalculator.Application.Validate;
 using PaperCutCalculator.Communication.Requests;
+using PaperCutCalculator.Exceptions.Exceptions;
 using PapperCutCalculator.Communication.Responses;
 
 namespace PaperCutCalculator.Application.UseCase.PaperCut.Calculate
@@ -10,7 +11,13 @@ namespace PaperCutCalculator.Application.UseCase.PaperCut.Calculate
         {
             Validate(request);
 
-            throw new NotImplementedException();
+            var result = new PaperCutResponse
+            {
+                SheetsPerLargePaper = 10,
+                RequiredLargePapers = 0
+            };
+
+            return Task.FromResult(result);
         }
 
         private void Validate(PaperCutRequest request)
@@ -23,7 +30,7 @@ namespace PaperCutCalculator.Application.UseCase.PaperCut.Calculate
             {
                 var errors = result.Errors.Select(error => error.ErrorMessage).ToList();
 
-                throw new ArgumentException(string.Join(",", errors));
+                throw new ErrorOnValidationException(errors);
             }
         }
     }
