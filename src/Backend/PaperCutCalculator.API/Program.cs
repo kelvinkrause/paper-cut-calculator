@@ -1,5 +1,6 @@
 using PaperCutCalculator.API.Filter;
 using PaperCutCalculator.API.Middleware;
+using PaperCutCalculator.Application;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -7,6 +8,8 @@ builder.Services.AddMvc(options =>
 {
     options.Filters.Add<FilterException>();
 });
+
+builder.Services.AddApplication();
 
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle

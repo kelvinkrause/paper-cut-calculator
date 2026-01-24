@@ -1,7 +1,7 @@
 ﻿
 namespace PaperCutCalculator.Domain.Services
 {
-    public class PaperCutCalculatorService : IPaperCutCalculatorService
+    public class PaperCutCalculatorService
     {
         public (int SheetsPerLargePaper, int RequiredLargePapers) CalculateAsync(
             double largeWidth, 

@@ -13,11 +13,11 @@ namespace PaperCutCalculator.API.Controller
         [HttpPost]
         [ProducesResponseType(typeof(PaperCutResponse), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ResponseErrorJson), StatusCodes.Status500InternalServerError)]
-        public IActionResult CalculatePapperCutAsync([FromBody] PaperCutRequest request)
+        public IActionResult CalculatePapperCutAsync(
+            [FromBody] PaperCutRequest request,
+            [FromServices] IPaperCutCalculateUseCase service)
         {
-            var useCase = new PaperCutCalculateUseCase();
-
-            var response = useCase.Execute(request);
+            var response = service.Execute(request);
 
             return Ok(response);
         }
