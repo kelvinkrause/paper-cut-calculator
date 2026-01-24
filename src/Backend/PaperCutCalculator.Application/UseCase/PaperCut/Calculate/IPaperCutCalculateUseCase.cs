@@ -5,6 +5,6 @@ namespace PaperCutCalculator.Application.UseCase.PaperCut.Calculate
 {
     internal interface IPaperCutCalculateUseCase
     {
-        public Task<PaperCutResponse> Execute(PaperCutRequest request);
+        public PaperCutResponse Execute(PaperCutRequest request);
     }
 }
