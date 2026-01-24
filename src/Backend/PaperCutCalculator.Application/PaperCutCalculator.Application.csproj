@@ -8,10 +8,13 @@
 
   <ItemGroup>
     <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.2" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\Shared\PaperCutCalculator.Communication\PaperCutCalculator.Communication.csproj" />
+    <ProjectReference Include="..\..\Shared\PaperCutCalculator.Exceptions\PaperCutCalculator.Exceptions.csproj" />
+    <ProjectReference Include="..\PaperCutCalculator.Domain\PaperCutCalculator.Domain.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using PaperCutCalculator.Application.UseCase.PaperCut.Calculate;
 using PaperCutCalculator.Communication.Requests;
+using PaperCutCalculator.Communication.Responses;
 using PapperCutCalculator.Communication.Responses;
 
 namespace PaperCutCalculator.API.Controller
@@ -11,17 +12,14 @@ namespace PaperCutCalculator.API.Controller
     {
         [HttpPost]
         [ProducesResponseType(typeof(PaperCutResponse), StatusCodes.Status200OK)]
-        public IActionResult CalculatePapperCut([FromBody] PaperCutRequest request)
+        [ProducesResponseType(typeof(ResponseErrorJson), StatusCodes.Status500InternalServerError)]
+        public IActionResult CalculatePapperCutAsync(
+            [FromBody] PaperCutRequest request,
+            [FromServices] IPaperCutCalculateUseCase service)
         {
-            var useCase = new PaperCutCalculateUseCase();
+            var response = service.Execute(request);
 
-            var response = useCase.Execute(request);
-
-            return Ok(new PaperCutResponse
-            {
-                SheetsPerLargePaper = 0,
-                RequiredLargePapers = 0
-            });
+            return Ok(response);
         }
     }
 }
