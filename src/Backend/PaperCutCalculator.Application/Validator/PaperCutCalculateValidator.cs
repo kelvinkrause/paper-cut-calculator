@@ -1,5 +1,6 @@
 ﻿using FluentValidation;
 using PaperCutCalculator.Communication.Requests;
+using PaperCutCalculator.Exceptions.Resources;
 
 namespace PaperCutCalculator.Application.Validate
 {
@@ -10,42 +11,42 @@ namespace PaperCutCalculator.Application.Validate
             RuleFor(request => request.LargeSheetLength)
                 .Cascade(CascadeMode.Stop)
                 .GreaterThan(0)
-                .WithMessage("Large sheet length must be greater than zero.")
+                .WithMessage(ResourceMessageException.PAPERCUT_LARGE_LENGTH_GREATER_THAN_ZERO)
                 .GreaterThan(request => request.SmallSheetLength)
-                .WithMessage("Large sheet length must be greater than small sheet length.")
+                .WithMessage(ResourceMessageException.PAPERCUT_LARGE_LENGTH_GT_SMALL_LENGTH)
                 .GreaterThan(request => request.SmallSheetWidth)
-                .WithMessage("Large sheet length must be greater than small sheet width.");
+                .WithMessage(ResourceMessageException.PAPERCUT_LARGE_LENGTH_GT_SMALL_WIDTH);
 
             RuleFor(request => request.LargeSheetWidth)
                 .Cascade(CascadeMode.Stop)
                 .GreaterThan(0)
-                .WithMessage("Large sheet width must be greater than zero.")
+                .WithMessage(ResourceMessageException.PAPERCUT_LARGE_WIDTH_GREATER_THAN_ZERO)
                 .GreaterThan(request => request.SmallSheetWidth)
-                .WithMessage("Large sheet width must be greater than small sheet width.")
+                .WithMessage(ResourceMessageException.PAPERCUT_LARGE_WIDTH_GT_SMALL_WIDTH)
                 .GreaterThan(request => request.SmallSheetLength)
-                .WithMessage("Large sheet width must be greater than small sheet length.");
+                .WithMessage(ResourceMessageException.PAPERCUT_LARGE_WIDTH_GT_SMALL_LENGTH);
 
             RuleFor(request => request.SmallSheetLength)
                 .Cascade(CascadeMode.Stop)
                 .GreaterThan(0)
-                .WithMessage("Small sheet length must be greater than zero.")
+                .WithMessage(ResourceMessageException.PAPERCUT_SMALL_LENGTH_GREATER_THAN_ZERO)
                 .LessThanOrEqualTo(request => request.LargeSheetLength)
-                .WithMessage("Small sheet length must be less than or equal to large sheet length.")
+                .WithMessage(ResourceMessageException.PAPERCUT_SMALL_LENGTH_LTE_LARGE_LENGTH)
                 .LessThanOrEqualTo(request => request.LargeSheetWidth)
-                .WithMessage("Small sheet length must be less than or equal to large sheet width.");
+                .WithMessage(ResourceMessageException.PAPERCUT_SMALL_LENGTH_LTE_LARGE_WIDTH);
 
             RuleFor(request => request.SmallSheetWidth)
                 .Cascade(CascadeMode.Stop)
                 .GreaterThan(0)
-                .WithMessage("Small sheet width must be greater than zero.")
+                .WithMessage(ResourceMessageException.PAPERCUT_SMALL_WIDTH_GREATER_THAN_ZERO)
                 .LessThanOrEqualTo(request => request.LargeSheetWidth)
-                .WithMessage("Small sheet width must be less than or equal to large sheet width.")
+                .WithMessage(ResourceMessageException.PAPERCUT_SMALL_WIDTH_LTE_LARGE_WIDTH)
                 .LessThanOrEqualTo(request => request.LargeSheetLength)
-                .WithMessage("Small sheet width must be less than or equal to large sheet length.");
+                .WithMessage(ResourceMessageException.PAPERCUT_SMALL_WIDTH_LTE_LARGE_LENGTH);
 
             RuleFor(request => request.DesiredQuantity)
                 .GreaterThan(0)
-                .WithMessage("Desired quantity must be greater than zero.");
+                .WithMessage(ResourceMessageException.PAPERCUT_DESIRED_QUANTITY_GREATER_THAN_ZERO);
         }
     }
 }

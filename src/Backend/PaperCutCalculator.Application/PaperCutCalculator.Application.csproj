@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\Shared\PaperCutCalculator.Communication\PaperCutCalculator.Communication.csproj" />
+    <ProjectReference Include="..\..\Shared\PaperCutCalculator.Exceptions\PaperCutCalculator.Exceptions.csproj" />
   </ItemGroup>
 
 </Project>
